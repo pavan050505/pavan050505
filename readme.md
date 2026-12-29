@@ -1,88 +1,34 @@
-<h1 align="center">👋 Hi, I'm Pavan Bhosle</h1>
-<h3 align="center">AI & Data Science Engineer | Problem Solver</h3>
+# Hi, I'm Pavan Bhosle 👋
 
----
+**B.Tech in Artificial Intelligence & Data Science (2026) | Aspiring AI/ML Engineer**
 
-### 🧍‍♂️ About Me
-I'm an aspiring **AI & Data Science Engineer** passionate about developing smart systems and scalable software products.  
-I'm highly interested in **Machine Learning, NLP, Computer Vision, Full-Stack Web Development, and 3D Web Experiences**.
+I build practical AI applications with Python, machine learning and computer vision, with full-stack development experience from personal projects. I'm particularly interested in real-time object detection, intelligent automation and data-driven applications.
 
-🎯 I like building products that solve real-world problems.  
-💡 I enjoy learning new technologies and improving user experience through design & performance.  
+[Portfolio website](https://pavan-portfolio-1116.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/pavan-bhosle-877b9624b/) · [Email](mailto:pavanbhosle1616@gmail.com)
 
----
+## Featured AI/ML projects
 
-### 🚀 Areas of Interest
-- Machine Learning & Deep Learning  
-- Natural Language Processing  
-- Computer Vision Applications  
-- Full-Stack Web Development  
-- 3D Web Development (Three.js + React)  
+| Project | What it does |
+| --- | --- |
+| [Intelligent Traffic Monitoring System](https://github.com/pavan050505/intelligent-traffic-monitoring-system) | Real-time vehicle detection, classification and category-wise counting for traffic analysis using Python, OpenCV and YOLO. |
+| [AI Helmet Detection System](https://github.com/pavan050505/AI-Helmet-Detection-System) | Real-time helmet detection, safety tracking and a full-stack dashboard. |
+| [Vehicle Detection & Counting](https://github.com/pavan050505/vehicle-detection-counter) | Detects and counts vehicles by category using OpenCV. |
+| [AI Career Coach](https://github.com/pavan050505/ai-career-coach-01) | Career recommendations and resume insights based on users' interests and goals. |
+| [AI Resume Analyzer](https://github.com/pavan050505/AI-Resume-Analyzer) | Resume analysis, keyword extraction, skill-gap insights and optimization suggestions. |
+| [AI Lead Generator](https://github.com/pavan050505/ai-lead-generator) | Business lead extraction using Google Maps, web scraping and Gemini AI. |
 
----
+## Technical skills
 
-### 🛠️ Skills & Tools
-**Languages:** Python, JavaScript, Java  
-**Backend:** Flask, Node.js  
-**Frontend:** React, HTML, CSS, Bootstrap, Tailwind  
-**AI/ML:** TensorFlow, Scikit-Learn, NumPy, Pandas, OpenCV  
-**Databases:** PostgreSQL, MongoDB  
-**Tools:** Git, GitHub, Figma, VS Code  
+- **AI/ML:** Machine Learning, Deep Learning, Computer Vision, Object Detection, Object Tracking, NLP, Generative AI
+- **Python ecosystem:** Python, YOLO, OpenCV, NumPy, Pandas, scikit-learn, TensorFlow
+- **Development:** Flask, JavaScript, React, Node.js, HTML/CSS, Tailwind CSS
+- **Data:** SQL, PostgreSQL, MongoDB
+- **Tools:** Git, GitHub, VS Code
 
----
+## Open to opportunities
 
-### 📌 Featured Projects
-| Project | Description |
-|--------|-------------|
-| **AI Career Coach** | AI-powered system for career suggestions, resume insights & mock interviews |
-| **UniConnect** | Social networking platform for students – posts, events, messaging, profiles |
-| **RoomCraft** | AI-based interior design system that transforms room images |
-| **Gesture Game** | Human-motion controlled game using OpenCV & MediaPipe |
+Seeking entry-level AI Engineer, Machine Learning Engineer and Computer Vision Engineer roles. Open to on-site, hybrid and remote opportunities in Pune, Mumbai, Bengaluru, Hyderabad and Aurangabad.
 
-🔗 *Explore my repositories to know more.*
+## Connect
 
----
-
-### 📈 GitHub Activity Dashboard
-
-<table align="center">
-  <tr>
-    <td>
-      <img src="https://github-readme-stats.vercel.app/api?username=pavan050505&show_icons=true&theme=default" height="170"/>
-    </td>
-    <td>
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pavan050505&layout=compact&theme=default" height="170"/>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=pavan050505&theme=default" height="180"/>
-    </td>
-  </tr>
-</table>
-
----
-
-### 🌍 Connect With Me
-<p align="center">
-  <a href="mailto:pavanbhosle1616@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail" width="45" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/pavan-bhosle-877b9624b/">
-    <img src="https://skillicons.dev/icons?i=linkedin" width="45" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.instagram.com/pavan_bhosle_05/">
-    <img src="https://skillicons.dev/icons?i=instagram" width="45" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://x.com/PavanBhosle005">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/5/53/X_logo_2023_original.svg" width="45" />
-  </a>
-</p>
-
-
----
-
-<p align="center">🚀 Always exploring, learning, and building impactful projects.</p>
+[LinkedIn](https://www.linkedin.com/in/pavan-bhosle-877b9624b/) · [Portfolio source](https://github.com/pavan050505/pavan-portfolio-1116) · [Email](mailto:pavanbhosle1616@gmail.com) · [Instagram](https://www.instagram.com/pavan_bhosle_05/) · [X](https://x.com/PavanBhosle005)
